@@ -21,6 +21,7 @@ for box in r.boxes:
     conf = float(box.conf[0])                   # Độ tin cậy
     cls_id = int(box.cls[0])                    # ID lớp
     label = f'{model.names[cls_id]} {conf:.2f}'  # Nhãn + độ tin cậy
+    print(label)
 
     # Vẽ khung và nhãn
     cv2.rectangle(img_resized, (x1, y1), (x2, y2), (0, 255, 0), 2)
